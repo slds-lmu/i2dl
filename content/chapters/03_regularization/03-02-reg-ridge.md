@@ -13,4 +13,4 @@ In this section, we introduce Ridge regression as a key approach to regularizing
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-regu-l2.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/05-regularization/05-regularization-02-l2.pdf" >}}
